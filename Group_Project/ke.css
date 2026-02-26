@@ -1,0 +1,213 @@
+
+body{
+    margin: 0px;
+    padding: 0px;
+    overflow-x: hidden;
+
+}
+
+h1{
+    position: relative;
+    bottom: 75px;
+    left: 60px;
+}
+nav{
+    height: 70px;
+    display: block;
+    position: fixed;
+    width: 100%;
+    background-color: black;
+    z-index: 1;
+}
+h5{
+    position: relative;
+    bottom: 95px;
+}
+a{
+    text-decoration: none;
+    position: relative;
+    bottom: 160px;
+    left: 250px;
+    padding: 15px;
+    color: white;
+    font-size: 22px;
+}
+.search{
+    position: relative;
+    bottom: 185px;
+    left: 950px;
+    
+}
+input{
+    width: 200px;
+    height: 26px;
+    border: 3px solid White;
+    border-radius: 2px;
+}
+button{
+    border: 2px sold white;
+    border-radius: 5%;
+    width: 70px;
+    height: 25px;
+    background-color: yellow;
+    
+}
+.box{
+    width: 500px;
+    height: 310px;
+    border: 4px solid black;
+    background-color: black;
+    color: white;
+    border: 5px solid yellow;
+    border-radius: 20px;
+    position: relative;
+    left: 380px;
+    top: 60px;
+}
+.kk{
+    bottom: 200px;
+    left: 150px;
+}
+p{
+    padding: 30px;
+    text-indent: 200px;
+    position: relative;
+    top: 50px;
+}
+table{
+    width: 400px;
+    height: 500px;
+    position: relative;
+    left: 50px;
+    bottom: 80px;
+    backdrop-filter: blur(10px);
+}
+.slide-link{
+ text-decoration: underline;
+  color: blue;
+  animation: slidein 10s ease-in-out infinite;
+  position: absolute;
+  top: 90px;
+  left: 75px;
+  
+}
+@keyframes slidein{
+    0%{
+        transform: translateX(0px);
+    }
+    50%{
+        transform: translateX(800px);
+    }
+} 
+.slide-link1{
+  text-decoration: underline;
+  color: blue;
+  animation: slide 10s ease-in-out infinite;
+  position: absolute;
+  top: 130px;
+  left: 20px;
+}
+@keyframes slide{
+    0%{
+        transform: translateX(0px);
+    }
+    50%{
+        transform: translateX(870px);
+    }
+}     
+.slide-link2{
+  text-decoration: underline;
+  color: blue;
+  animation: slide1 10s ease-in-out infinite;
+  position: absolute;
+  top: 170px;
+  left: 0px;
+}
+@keyframes slide1{
+    0%{
+        transform: translateX(0px);
+    }
+    50%{
+        transform: translateX(940px);
+    }
+} 
+.slide-link3{
+  text-decoration: underline;
+  color: blue;
+  animation: slid 10s ease-in-out infinite;
+  position: absolute;
+  top: 210px;
+  left: 80px;
+}
+@keyframes slid{
+    0%{
+        transform: translateX(0px);
+    }
+    50%{
+        transform: translateX(940px);
+    }
+} 
+.slide-link4{
+  text-decoration: underline;
+  color: blue;
+  animation: slid1 10s ease-in-out infinite;
+  position: absolute;
+  top: 250px;
+  left: 110px;
+}
+@keyframes slid1{
+    0%{
+        transform: translateX(0px);
+    }
+    50%{
+        transform: translateX(940px);
+    }
+} 
+.slide-link5{
+ text-decoration: underline;
+  color: blue;
+  animation: sli 10s ease-in-out infinite;
+  position: absolute;
+  top: 290px;
+  left: 150px;
+}
+@keyframes sli{
+    0%{
+        transform: translateX(0px);
+    }
+    50%{
+        transform: translateX(940px);
+    }
+} 
+.slide-link6{
+  text-decoration: underline;
+  color: blue;
+  animation: sl 10s ease-in-out infinite;
+  position: absolute;
+  top: 330px;
+  left: 0px;
+}
+@keyframes sl{
+    0%{
+        transform: translateX(0px);
+    }
+    50%{
+        transform: translateX(940px);
+    }
+} 
+.slide-link7{
+  text-decoration: underline;
+  color: blue;
+  animation: slidein1 10s ease-in-out infinite;
+  position: absolute;
+  top: 370px;
+  left: 160px;
+}
+@keyframes slidein1{
+    0%{
+        transform: translateX(0px);
+    }
+    50%{
+        transform: translateX(940px);
+    }
+} 
